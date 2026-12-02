@@ -1,6 +1,9 @@
 # Parallel agents by task-risk bucket — Simon Willison
 
-Source: [Embracing the parallel coding agent lifestyle](https://simonwillison.net/2025/Oct/5/parallel-coding-agents/)
+Source: [Embracing the parallel coding agent lifestyle](https://simonwillison.net/2025/Oct/5/parallel-coding-agents/) (Oct 2025)
+
+> As of 2026 Simon frames the core skill as "agentic engineering": confidently instruct, then
+> confidently verify. See the README entry. The buckets below are still a useful filter.
 
 Simon's framing for *which* tasks are safe to fire off in parallel. The bottleneck
 is your review capacity, so only the low-stakes buckets run unattended; the risky
@@ -16,7 +19,7 @@ one you supervise.
 Operational notes from his setup:
 - Multiple terminals, **YOLO mode** (no approvals) only for tasks where malicious
   instructions can't reach the context.
-- Run agents in **isolation** — fresh checkout in `/tmp` (or worktrees) so parallel
+- Run agents in **isolation** — fresh checkout in `/tmp` (he hadn't adopted worktrees at the time) so parallel
   agents don't collide.
 - For riskier tasks, use **async cloud agents** (e.g. Codex Cloud) to limit blast radius.
 - Recommended companion read: Josh Bleecher Snyder's "send out a scout" — hand the

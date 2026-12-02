@@ -7,9 +7,18 @@
 # You tune behavior by editing PROMPT.md (adding "signs"), not by blaming the tool.
 #
 # Works with any agent that doesn't cap tool calls (Claude Code, Amp, Codex, ...).
+#
+# 2026 update: Huntley now frames this as "loop engineering": put the whole system
+# under test so feedback steers the loop (https://ghuntley.com/agency/).
+# Native Claude Code equivalent: /goal <finish condition> with auto mode.
 
+# Huntley's original line (from the post):
+#   while :; do cat PROMPT.md | claude-code ; done
+#
+# The installed CLI today is `claude`, and -p runs one prompt non-interactively.
+# Run this in a sandbox or throwaway checkout: it loops forever and edits files.
 while :; do
-  cat PROMPT.md | claude-code
+  cat PROMPT.md | claude -p
 done
 
 # ---------------------------------------------------------------------------

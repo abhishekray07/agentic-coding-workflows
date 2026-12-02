@@ -1,6 +1,6 @@
 # Compound engineering — Kieran Klaassen (Every)
 
-Source: [Every — Compound Engineering guide](https://every.to/guides/compound-engineering) · plugin: [`EveryInc/compound-engineering-plugin`](https://github.com/EveryInc/compound-engineering-plugin)
+Source: [Every — Compound Engineering guide](https://every.to/guides/compound-engineering) · [Compound Engineering Gets an Upgrade (May 2026, updated Nov 2026)](https://every.to/p/compound-engineering-gets-an-upgrade) · plugin: [`EveryInc/compound-engineering-plugin`](https://github.com/EveryInc/compound-engineering-plugin)
 
 **Core philosophy:** each unit of engineering work should make subsequent units
 *easier — not harder*. Features teach the system new capabilities; bug fixes
@@ -16,8 +16,15 @@ ideate → brainstorm → plan → work → review → polish → compound → r
   and judge the result (polish/compound). The agent plans, codes, tests, reviews, and
   preps the PR.
 - **Compound is the step everyone skips — and it's where the gains are.** After shipping,
-  capture the reusable insight and write it into `CLAUDE.md` / `AGENTS.md` so the system
-  catches it automatically next time. Verify: *"Would the system catch this next time?"*
+  capture the reusable insight. The plugin's `/ce-compound` writes it to `docs/solutions/`,
+  which the next `/ce-plan` reads as grounding (project-wide rules still go in `CLAUDE.md` /
+  `AGENTS.md`). Verify: *"Would the system catch this automatically next time?"*
+
+## The commands (plugin v3.40, Nov 2026)
+
+`/ce-plan` → `/ce-work` → review → `/ce-polish` (opens the running app; you say what feels
+off) → `/ce-compound`. `/lfg` runs the whole loop. The plugin is now 38 skills, with
+reviewer agents living inside them.
 
 ## Principles worth stealing
 

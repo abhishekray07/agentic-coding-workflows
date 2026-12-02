@@ -1,10 +1,12 @@
 # The `/commit-push-pr` slash-command pattern — Boris Cherny
 
-Source: [InfoQ — Inside the Workflow of Claude Code's Creator](https://www.infoq.com/news/2026/01/claude-code-creator-workflow/)
+Source: [InfoQ — Inside the Workflow of Claude Code's Creator](https://www.infoq.com/news/2026/01/claude-code-creator-workflow/) (as of Jan 2026)
 
 Boris uses a `/commit-push-pr` command "dozens of times every day." The trick:
 **pre-compute git state with inline bash** so the model doesn't waste a round-trip
 figuring out what changed — it just acts.
+
+Boris hasn't published the file itself. Below is **our example** of the pattern InfoQ describes, not his exact command.
 
 Create `.claude/commands/commit-push-pr.md`:
 
