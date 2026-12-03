@@ -1,6 +1,6 @@
 # Agentic Coding Workflows
 
-> How top engineers work with Claude Code, Codex, and other coding agents, organized by topic. Every idea links to the person who said it and the date.
+> How engineers work with Claude Code, Codex, and other coding agents, organized by topic.
 
 **Last updated: December 2, 2026.**
 ---
