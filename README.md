@@ -19,6 +19,7 @@ Start with the problem you have, then read that topic.
 | PRs pile up faster than you can review them | [7. Code review](#7-code-review) |
 | Long or overnight runs go wrong | [8. Long-running and parallel work](#8-long-running-and-parallel-work) |
 | You can't decide between terminal, desktop, cloud, or phone | [9. Where you work](#9-where-you-work) |
+| Your prompts and `CLAUDE.md` were written for older models | [What you no longer need](#what-you-no-longer-need) |
 
 Each topic lists approaches. Each approach has one line on why it helps, then a table of who uses it and what they said. Pick one, try it on real work, and keep it if it helps. People don't always agree, so see [where they disagree](#where-they-disagree).
 
@@ -499,6 +500,26 @@ A harness is the program that runs the model and its tools. If it's yours, no ve
 - **Cloud sessions** run in Anthropic's cloud and keep going after you disconnect. Start one with `claude --cloud "Fix the auth bug in src/auth/login.ts"`, and pull it back with `--teleport`. ([Docs](https://code.claude.com/docs/en/claude-code-on-the-web))
 
 > ⚠️ `--cloud` creates a **cloud** session. `--remote-control` opens a **local** session you can view remotely, and it needs the local `claude` process to keep running.
+
+---
+
+## What you no longer need
+
+Many habits from 2024 and 2025 were workarounds for weaker models. Newer models (Opus 5.5, Fable 5.2, GPT-6 Astra) don't need them, and some now make results worse. To find these lines in your own setup, run `/checkup prompt-audit` in Claude Code. It flags instructions your model no longer needs ([Lydia Hallie, X, Sep 25](https://x.com/lydiahallie/status/2103617988918485226)).
+
+| You used to… | Why you can stop | Who says so |
+|---|---|---|
+| Write rules in caps: IMPORTANT, CRITICAL, YOU MUST | Models follow a plain sentence now. Shouting makes them overdo the rule. | Claude Code docs: "piling on emphasis mostly makes Claude over-apply the rule." ([Docs](https://code.claude.com/docs/en/best-practices)) · Lance Martin (Anthropic): it "can lead to verbosity and extra tool calls when working with frontier models." ([X, Sep 2](https://x.com/RLanceMartin/status/2095170001175199771)) |
+| Add "think step by step" or "think hard" | The model always thinks first. The effort setting decides how much. | Addy Osmani (Anthropic): "Opus 5.5 always thinks before it replies, and it decides how much. You don't need to ask it to think." ([Guide, Sep 22](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)) · Claude Code docs: "Effort is the control for that." ([Docs](https://code.claude.com/docs/en/best-practices)) |
+| Run on high or max effort all the time | Medium handles most work. Save high for checking. See [section 3](#3-effort-and-model-choice). | Thariq Shihipar: "But you don't need this level of effort for every task." ([X, Sep 25](https://x.com/trq212/status/2103576349499855160)) · Adam Wolff (Claude Code): "I mostly run Opus 5.5 on medium." ([X, Oct 29](https://x.com/dmwlff/status/2115614417689944066)) |
+| Run `/compact` or clear context early to stay under the limit | Windows are 1M tokens and compaction runs on its own. Clearing between unrelated tasks still helps. | Claude Code docs: "Most current models have a 1M-token window and compaction happens on its own, so running out is rare." ([Docs](https://code.claude.com/docs/en/best-practices)) · Dex Horthy: "compaction is much better now so for certain things you may not need to explicitly clear or externalize context" ([X, Nov 7](https://x.com/dexhorthy/status/2119165267368698188)) |
+| Hand work to subagents to save context | Context is rarely the limit now. Subagents still help for parallel work and a fresh review. See [section 8](#8-long-running-and-parallel-work). | Claude Code docs: "Handing the same task to a subagent doesn't make the answer any better." ([Docs](https://code.claude.com/docs/en/best-practices)) · Diane Sarkis (Anthropic): "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design" ([Article, Oct 22](https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop)) |
+| Feed the task in tiny steps | Models hold long tasks together. Give the whole task and the finish line. | Addy Osmani: "Give the whole task in one message." ([Guide, Sep 22](https://claude.dev/blog/getting-the-most-out-of-opus-5-5/)) · OpenAI: "overly specific guidance can now hinder results where it previously helped." ([Guide, Sep 11](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra)) |
+| Say "double-check", "run the tests", "don't be lazy", "keep going" | Models test and finish on their own. These lines now cause extra work. Give it a check to pass instead. | OpenAI: "Previous models needed encouragement to run tests and check their work. GPT-6 Astra does that on its own, so the same instructions can lead to unnecessary testing." ([Guide, Sep 11](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra)) · Claude Code docs: such lines "are more likely to cause over-work than fix a stall." ([Docs](https://code.claude.com/docs/en/best-practices)) |
+| Map your architecture and files in `CLAUDE.md` | The agent reads the repo itself. Write down only what the code can't tell it. | Claude Code docs: "Claude reads the repo itself. Only write down what isn't in there." ([Docs](https://code.claude.com/docs/en/best-practices)) · OpenAI: "GPT-6 Astra can work out what it needs to read without being pushed to review the whole project before every change." ([Guide, Sep 11](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra)) |
+| Write the whole spec yourself | You still need a spec. You don't have to write it alone: let the model interview you. | Claude Code docs: "Ask Claude to interview you instead" ([Docs](https://code.claude.com/docs/en/best-practices)) · Thariq Shihipar: "Give Claude a spec and ask it to interview me about any details I'm missing" ([X, Sep 25](https://x.com/trq212/status/2103576349499855160)) |
+
+One exception: `ultrathink` is back in Claude Code for a single hard turn ([Adam Wolff, X, Oct 29](https://x.com/dmwlff/status/2115614417689944066)). The Claude Code docs page has no date. It mentions Fable 5.2, so it was written this fall. We read it on December 2.
 
 ---
 
