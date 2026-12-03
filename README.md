@@ -2,10 +2,7 @@
 
 > How top engineers work with Claude Code, Codex, and other coding agents, organized by topic. Every idea links to the person who said it and the date.
 
-**Last updated: December 2, 2026.** Every claim comes from a post, talk, or repo published between **September 2 and December 2, 2026**. Older material was removed, even when it's famous.
-
-The sources are 14 practitioners: the creator of Claude Code, the inventor of the Ralph loop, the authors of the most-starred skill and plugin repos, and engineers like Simon Willison, Kent Beck, and Mitchell Hashimoto. [Who they are ↓](#the-people) Each topic ends with a few more talks and posts from other engineers.
-
+**Last updated: December 2, 2026.**
 ---
 
 ## The short version
