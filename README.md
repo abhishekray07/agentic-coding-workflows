@@ -6,7 +6,7 @@
 
 **Topics:** 1. [The human side](#1-the-human-side) · 2. [Prompting and planning](#2-prompting-and-planning) · 3. [Effort and model choice](#3-effort-and-model-choice) · 4. [Instructions and skills](#4-instructions-and-skills) · 5. [An agent-friendly codebase](#5-an-agent-friendly-codebase) · 6. [Validation](#6-validation) · 7. [Code review](#7-code-review) · 8. [Long-running and parallel work](#8-long-running-and-parallel-work) · 9. [Where you work](#9-where-you-work)
 
-**Also:** [Where they disagree](#where-they-disagree) · [Copy-paste artifacts](#copy-paste-artifacts)
+**Also:** [Where they disagree](#where-they-disagree)
 
 ---
 
@@ -271,18 +271,6 @@ The engine is the same everywhere. What changes is where the work runs and where
 - **Reading the code.** Mitchell wants you able to defend anything customer-facing; Simon reviews every agent PR. Van Horn: "I still never read the plans." Huntley no longer thinks readable code is the goal: "I no longer think that's the goal." ([Oct 2 2026](https://ghuntley.com/readable/)) Kieran, who stopped reading code earlier, is now asking whether to start again.
 - **Planning.** Thariq, steipete, and Nadeem are moving away from Plan mode. Van Horn runs `/ce-plan` on every idea. The common ground: plans live in files the agent reads.
 - **Going wide vs. going deep.** Boris, Garry, and Van Horn run many threads and agents. Thariq and Kent say most people should slow down and focus.
-
----
-
-## Copy-paste artifacts
-
-The runnable pieces people shared this fall, in [`/artifacts`](./artifacts):
-
-- **Matt Pocock**: [three prompts: /retro, the 5k-token hook, comment cleanup](./artifacts/matt-pocock-prompts.md)
-- **Lauren Tan**: [her prompts](./artifacts/lauren-tan-prompts.md) · [the overnight contract](./artifacts/lauren-tan-overnight-contract.md)
-- **Garry Tan**: [the methodology-appendix skill](./artifacts/garry-tan-methodology-appendix.md)
-- **Thariq Shihipar**: [the effort loop](./artifacts/thariq-shihipar-effort-loop.md)
-- **Geoffrey Huntley**: [loop guardrails](./artifacts/geoffrey-huntley-loop-guardrails.md)
 
 ---
 
