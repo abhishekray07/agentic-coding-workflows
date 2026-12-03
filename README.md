@@ -4,9 +4,23 @@
 
 **Last updated: December 2, 2026.** Only sources from **September 2 to December 2, 2026** count. Older material is out, even when it's famous.
 
-**Topics:** 1. [The human side](#1-the-human-side) · 2. [Prompting and planning](#2-prompting-and-planning) · 3. [Effort and model choice](#3-effort-and-model-choice) · 4. [Instructions and skills](#4-instructions-and-skills) · 5. [An agent-friendly codebase](#5-an-agent-friendly-codebase) · 6. [Validation](#6-validation) · 7. [Code review](#7-code-review) · 8. [Long-running and parallel work](#8-long-running-and-parallel-work) · 9. [Where you work](#9-where-you-work)
+## How to use this
 
-**Also:** [Where they disagree](#where-they-disagree)
+Start with the problem you have, then read that topic.
+
+| If… | Read |
+|---|---|
+| You're busy all day but not shipping much | [1. The human side](#1-the-human-side) |
+| The agent builds the wrong thing | [2. Prompting and planning](#2-prompting-and-planning) |
+| Your bill or usage limits are too high | [3. Effort and model choice](#3-effort-and-model-choice) |
+| The agent ignores your instructions | [4. Instructions and skills](#4-instructions-and-skills) |
+| The agent keeps making the same mistakes | [5. An agent-friendly codebase](#5-an-agent-friendly-codebase) |
+| Bugs get past the agent | [6. Validation](#6-validation) |
+| PRs pile up faster than you can review them | [7. Code review](#7-code-review) |
+| Long or overnight runs go wrong | [8. Long-running and parallel work](#8-long-running-and-parallel-work) |
+| You can't decide between terminal, desktop, cloud, or phone | [9. Where you work](#9-where-you-work) |
+
+Each topic lists approaches. Each approach says who uses it and why it helps, with a link to where they explain it. Pick one, try it on real work, and keep it if it helps. People don't always agree, so see [where they disagree](#where-they-disagree).
 
 ---
 
