@@ -5,15 +5,17 @@ workflows. The value is accuracy and attribution, so the bar is intentionally hi
 
 ## Adding a practitioner
 
-Open a PR that adds a section to `README.md`. It must include:
+The README is organized by topic. Open a PR that adds the person to **The people** table and adds their ideas as bullets under the topics they fit. It must include:
 
 1. **A real practitioner** — someone who builds, ships heavily with, or has named a
    technique for Claude Code / coding agents. Not an anonymous "10 tips" blog.
 2. **A primary source** — their own post, talk, podcast, or repo. Secondary coverage
    (e.g. a writeup *about* them) is fine as a supporting link but there must be a
-   primary one.
-3. **A distilled "signature move"** — one sentence on what makes their workflow distinct.
-4. **3–6 concrete bullets** — paraphrased from the source, not invented.
+   primary one. **It must be from the last three months.** Older posts get removed
+   at the next update, even famous ones.
+3. **A one-line "signature move"** for the people table, and each idea filed under a topic
+   (add a new topic only if none fits).
+4. **Concrete bullets** — paraphrased from the source, not invented, each with its own dated link.
 5. **A verbatim quote** (optional but nice) — clearly marked.
 
 Keep summaries paraphrased (our words); keep quotes exact. If you're featuring

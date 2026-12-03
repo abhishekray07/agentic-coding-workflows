@@ -1,6 +1,6 @@
 # The overnight contract: Lauren Tan (poteto)
 
-Source: [pstack guide, ch. 7: Run work while you sleep](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md) (updated Nov 2026)
+Source: [pstack guide, ch. 7: Run work while you sleep](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/07-overnight.md) (last updated Nov 2026)
 
 Lauren's rule before any unattended run: **earn the trust first.** Only leave a loop alone once you've done the task by hand (or watched an agent do it), the agent has the same tools and signals you'd use, every stage can prove its work, and you've turned repeated failures into tools or checks.
 
