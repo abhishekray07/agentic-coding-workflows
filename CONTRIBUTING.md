@@ -3,36 +3,33 @@
 This is a curated index of **real, publicly documented** Claude Code / agentic-coding
 workflows. The value is accuracy and attribution, so the bar is intentionally high.
 
-## Adding a practitioner
+## Adding an approach
 
-The README is organized by topic. Open a PR that adds the person to **The people** table and adds their ideas as bullets under the topics they fit. It must include:
+The README is organized by topic. Each topic lists approaches in this format:
 
-1. **A real practitioner** — someone who builds, ships heavily with, or has named a
-   technique for Claude Code / coding agents. Not an anonymous "10 tips" blog.
-2. **A primary source** — their own post, talk, podcast, or repo. Secondary coverage
-   (e.g. a writeup *about* them) is fine as a supporting link but there must be a
-   primary one. **It must be from the last three months.** Older posts get removed
-   at the next update, even famous ones.
-3. **A one-line "signature move"** for the people table, and each idea filed under a topic
-   (add a new topic only if none fits).
-4. **Concrete bullets** — paraphrased from the source, not invented, each with its own dated link.
-5. **A verbatim quote** (optional but nice) — clearly marked.
+```markdown
+**Name of the approach**
+- **Who:** the people who use it
+- **Why it helps:** one plain sentence, then their own words with a dated link.
+```
 
-Keep summaries paraphrased (our words); keep quotes exact. If you're featuring
-someone, link the canonical source so readers can go deep.
+Add a new person to an existing approach, or add a new approach under the topic it fits (add a new topic only if none fits). Every entry needs:
+
+1. **A real practitioner.** Someone who builds or ships with coding agents. Not an anonymous "10 tips" post.
+2. **A primary source.** Their own post, talk, podcast, or repo, **from the last three months**. Older sources get removed at the next update, even famous ones.
+3. **A dated link** for every claim, and quotes copied word for word.
 
 ## Adding an artifact
 
 Genuinely copy-pasteable prompts, hooks, scripts, or config go in `/artifacts`, one
 file per artifact. Each file must start with a comment/header crediting the source
-with a link. Don't paste someone's entire post — just the runnable bit.
+with a link. Don't paste someone's entire post, just the runnable bit.
 
 ## Style
 
 - Be concrete. "Runs 5–10 agents, each in its own git checkout" beats "uses parallelism."
 - No hype. This collection earns trust by being accurate and sourced.
-- One practitioner per section; alphabetical-by-impact ordering is fine, we'll sort.
 
 ## Corrections
 
-If you're featured and want an edit or removal, open an issue — we'll fix it fast.
+If you're featured and want an edit or removal, open an issue and we'll fix it fast.
